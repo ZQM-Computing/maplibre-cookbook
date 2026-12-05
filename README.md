@@ -15,6 +15,10 @@
 
 A **MapLibre GL JS web-mapping cookbook** for interactive maps and browser-based geospatial visualization. Explore vector-tile rendering, custom layers, 3D terrain, map interactions, and performance tuning through standalone HTML examples that load MapLibre from a CDN. Intended for frontend developers and GIS teams; verify browser support, tile/source licensing, attribution, security policy, and deployment behavior before production use.
 
+## GIS consulting
+
+These patterns come from real client work. Alex Zelenski — a GIS consultant in New Smyrna Beach, Florida, operating as ZQM Computing — offers PostGIS/QGIS development, spatial ETL, parcel wetland and flood screening, and workflow QA for engineering and environmental teams in Volusia County and beyond. Learn more: https://zqmlabs.com/computing/gis-consulting-new-smyrna-beach/
+
 ## Repository role and status
 
 **Status:** Active, public.
