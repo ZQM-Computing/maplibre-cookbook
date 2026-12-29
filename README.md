@@ -102,6 +102,34 @@ A successful manual smoke test is evidence for that browser and test session onl
 - Deck.gl overlay interop sketch
 - Offline/service-worker tile caching
 
+
+## Coordinate reference systems and map semantics
+
+MapLibre GL JS renders in a Web Mercator map view (EPSG:3857) while common GeoJSON inputs use WGS 84 longitude/latitude coordinates (longitude, latitude; EPSG:4326/CRS84 semantics). Vector tile sources follow their tile-source specification and may encode data in Web Mercator tile coordinates. Do not treat screen pixels, zoom levels, or map-view distances as survey measurements or projected engineering units. Confirm each source's CRS, tile scheme, attribution, and transformation behavior before analysis.
+
+## Data provenance and licensing
+
+Examples reference public demonstration tiles and remote style/source assets; they are not bundled authoritative datasets. Availability, content, attribution requirements, and license terms are controlled by the respective providers and may change independently of this repository. Verify the provider's current terms and attribution before reuse or publication. No live tile service, hosted style, or guaranteed external endpoint is supplied by this cookbook.
+
+## Performance and operational limits
+
+Examples are standalone browser demonstrations, not a production map application. Rendering performance depends on browser/device, tile source, network latency, style complexity, feature density, and zoom. CI does not render maps or measure frame rate, memory, accessibility, or tile-service capacity. Test representative data and target devices before deployment.
+
+## Security
+
+The examples load MapLibre GL JS and map assets from external HTTPS providers; this requires network access and exposes requests to those providers. Apply an appropriate Content Security Policy, restrict allowed tile/style origins, review remote assets, and avoid embedding credentials or signed URLs in public HTML. Treat feature properties and popup content as untrusted; escape or safely construct user-controlled content rather than inserting raw HTML. Do not assume the cookbook's static examples provide authentication, authorization, privacy controls, or production hosting.
+
+## Relationships
+
+- **Vector-tile and source patterns:** [MapLibre GL JS documentation](https://maplibre.org/maplibre-gl-js/docs/) describes the renderer; the examples here are standalone and do not depend on a ZQM-hosted tile service.
+- **Data production references:** [GDAL/OGR](https://github.com/ZQM-Computing/gdal-cookbook), [COG](https://github.com/ZQM-Computing/cog-cookbook), and [STAC](https://github.com/ZQM-Computing/stac-cookbook) cover adjacent data preparation/discovery workflows, not runtime dependencies.
+- **Portfolio index:** [geospatial-cookbooks](https://github.com/ZQM-Computing/geospatial-cookbooks) is a documentation index.
+
+## Maintenance
+
+Maintained by ZQM Computing. The examples load MapLibre GL JS 4.0.0 from unpkg; browser and remote-source behavior can change independently. The configured CI validates repository structure and selected source patterns only. Manual browser smoke-test evidence applies only to the recorded browser, session, and remote sources.
+
+
 ## Contributing
 
 See [CONTRIBUTING.md](https://github.com/ZQM-Computing/maplibre-cookbook/blob/main/CONTRIBUTING.md). Report security issues to <zqmcomputing@gmail.com> — please do not open a public issue for those.
