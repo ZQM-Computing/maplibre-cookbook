@@ -86,7 +86,7 @@ maplibre-cookbook/
 
 ## Validation
 
-CI currently provides repository linting; it does not launch a browser or verify map rendering, tile availability, accessibility, or console behavior. Treat browser validation as a manual smoke test:
+CI runs repository documentation checks and Python structural tests that inspect selected example files and SQL/API patterns. It does not launch a browser or verify map rendering, tile availability, accessibility, or console behavior. Treat browser validation as a manual smoke test:
 
 1. Serve the repository with `python3 -m http.server 8000`.
 2. Open each example in a current supported browser and inspect the developer console and network panel.
@@ -131,7 +131,7 @@ The configured CI workflow is the source of truth for automated checks. A passin
 
 ## Installation
 
-No installation — clone the repository and open the examples; patterns are copy-paste MapLibre GL JS snippets.
+No package installation or build step is required. Clone the repository and open the examples; they load MapLibre GL JS 4.0.0 from the unpkg CDN, so a network connection is required.
 
 *Part of [ZQM Computing](https://github.com/ZQM-Computing) — geospatial engineering, scientific computing, and infrastructure patterns; the geospatial arm of [ZQM Labs](https://zqmlabs.com), makers of Z's Quests & Mischief location games.*
 
