@@ -15,7 +15,7 @@
 
 A **MapLibre GL JS web-mapping cookbook** for interactive maps and browser-based geospatial visualization. Explore vector-tile rendering, custom layers, 3D terrain, map interactions, and performance tuning through standalone HTML examples that load MapLibre from a CDN. Intended for frontend developers and GIS teams; verify browser support, tile/source licensing, attribution, security policy, and deployment behavior before production use.
 
-## Repository role and status
+## Status
 
 **Status:** Active, public.
 
@@ -103,7 +103,7 @@ A successful manual smoke test is evidence for that browser and test session onl
 - Offline/service-worker tile caching
 
 
-## Coordinate reference systems and map semantics
+## Coordinate reference systems and spatial semantics
 
 MapLibre GL JS renders in a Web Mercator map view (EPSG:3857) while common GeoJSON inputs use WGS 84 longitude/latitude coordinates (longitude, latitude; EPSG:4326/CRS84 semantics). Vector tile sources follow their tile-source specification and may encode data in Web Mercator tile coordinates. Do not treat screen pixels, zoom levels, or map-view distances as survey measurements or projected engineering units. Confirm each source's CRS, tile scheme, attribution, and transformation behavior before analysis.
 
