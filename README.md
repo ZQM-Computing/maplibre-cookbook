@@ -15,7 +15,6 @@
 
 A **MapLibre GL JS web-mapping cookbook** for interactive maps and browser-based geospatial visualization. Explore vector-tile rendering, custom layers, 3D terrain, map interactions, and performance tuning through standalone HTML examples that load MapLibre from a CDN. Intended for frontend developers and GIS teams; verify browser support, tile/source licensing, attribution, security policy, and deployment behavior before production use.
 
-
 ## Purpose and scope
 
 ### Who this is for
@@ -99,8 +98,6 @@ maplibre-cookbook/
 
 ## Validation
 
-### Validation
-
 CI runs repository documentation checks and Python structural tests that inspect selected example files and SQL/API patterns. It does not launch a browser or verify map rendering, tile availability, accessibility, or console behavior. Treat browser validation as a manual smoke test:
 
 1. Serve the repository with `python3 -m http.server 8000`.
@@ -127,8 +124,6 @@ Examples reference public demonstration tiles and remote style/source assets; th
 
 ## Performance and operational limits
 
-### Performance and operational limits
-
 Examples are standalone browser demonstrations, not a production map application. Rendering performance depends on browser/device, tile source, network latency, style complexity, feature density, and zoom. CI does not render maps or measure frame rate, memory, accessibility, or tile-service capacity. Test representative data and target devices before deployment.
 
 ## Security
@@ -136,8 +131,6 @@ Examples are standalone browser demonstrations, not a production map application
 The examples load MapLibre GL JS and map assets from external HTTPS providers; this requires network access and exposes requests to those providers. Apply an appropriate Content Security Policy, restrict allowed tile/style origins, review remote assets, and avoid embedding credentials or signed URLs in public HTML. Treat feature properties and popup content as untrusted; escape or safely construct user-controlled content rather than inserting raw HTML. Do not assume the cookbook's static examples provide authentication, authorization, privacy controls, or production hosting.
 
 ## Relationships
-
-### Relationships
 
 - **Vector-tile and source patterns:** [MapLibre GL JS documentation](https://maplibre.org/maplibre-gl-js/docs/) describes the renderer; the examples here are standalone and do not depend on a ZQM-hosted tile service.
 - **Data production references:** [GDAL/OGR](https://github.com/ZQM-Computing/gdal-cookbook), [COG](https://github.com/ZQM-Computing/cog-cookbook), and [STAC](https://github.com/ZQM-Computing/stac-cookbook) cover adjacent data preparation/discovery workflows, not runtime dependencies.
@@ -161,8 +154,6 @@ The examples load MapLibre GL JS and map assets from external HTTPS providers; t
 - [geospatial-cookbooks](https://github.com/ZQM-Computing/geospatial-cookbooks) — Umbrella index for all ZQM geospatial pattern repos
 
 ## Maintenance
-
-### Maintenance
 
 Maintained by ZQM Computing. The examples load MapLibre GL JS 4.0.0 from unpkg; browser and remote-source behavior can change independently. The configured CI validates repository structure and selected source patterns only. Manual browser smoke-test evidence applies only to the recorded browser, session, and remote sources.
 
