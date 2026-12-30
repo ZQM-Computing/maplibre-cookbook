@@ -32,6 +32,10 @@ Web developers, GIS developers, and frontend engineers who need to put spatial d
 
 **Standing:** This repository is maintained independently. Automated checks cover only the paths and environments configured in its workflows; they do not establish production readiness or operational certification. This repository is standalone — no other repository or deployment depends on it.
 
+## Installation
+
+See [docs/installation.md](docs/installation.md) for software setup, platform prerequisites, and verification boundaries.
+
 ## Prerequisites
 
 - A modern browser (Chrome, Firefox, Safari, Edge)
